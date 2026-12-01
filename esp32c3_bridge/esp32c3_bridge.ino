@@ -15,8 +15,8 @@
 #include <BLEUtils.h>
 #include <BLE2902.h>
 
-const char *SSID = "Katv1-5";
-const char *PASS = "25022007";
+const char *SSID = "SSID";
+const char *PASS = "PASS";
 
 #define BAUD 1500000
 #define RXD 4
