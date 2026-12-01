@@ -51,7 +51,7 @@ usbnet-main/
 ├── CMakeLists.txt          # Build config
 ├── esp32c3_bridge/
 │   └── esp32c3_bridge.ino  # ESP32-C3 Arduino sketch (WiFi + BLE)
-└── prebuilt/               # Pre-built .uf2 files (original, no HID)
+└── prebuilt/               # Pre-built .uf2 files 
 ```
 
 ---
